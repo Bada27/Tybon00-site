@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>À propos — E-XELCOM by Tybon00</title>
+  <meta name="description" content="Découvrez E-XELCOM by Tybon00 — studio créatif basé à Dakar, spécialisé en photo, vidéo, infographie, 3D et communication digitale." />
+  <meta property="og:title" content="À propos — E-XELCOM by Tybon00" />
+  <meta property="og:description" content="Studio créatif à Dakar : photo, vidéo, 3D, digital." />
+  <meta property="og:image" content="assets/img/photo1.jpeg" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23c9956a'/><text x='16' y='23' text-anchor='middle' font-size='20' font-weight='900' font-family='serif' fill='%231a1210'>X</text></svg>" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <script defer src="assets/js/main.js"></script>
+
+  <style>
+    /* Animations CSS directes — pas de dépendance JS */
+    .about-hero    { animation: fadeUp .7s ease both; }
+    .about-split   { animation: fadeUp .7s .1s ease both; }
+    .about-values  { animation: fadeUp .7s .2s ease both; }
+    .about-actions { animation: fadeUp .7s .3s ease both; }
+    @keyframes fadeUp {
+      from { opacity:0; transform: translateY(22px); }
+      to   { opacity:1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a class="brand" href="index.html">
+        <span class="brand__logo">X</span>
+        <span class="brand__text"><strong>E-XELCOM</strong><small>by Tybon00</small></span>
+      </a>
+      <button class="navToggle" aria-label="Ouvrir le menu" aria-expanded="false" data-nav-toggle>
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" data-nav>
+        <a class="nav__link" href="index.html">Accueil</a>
+        <a class="nav__link is-active" href="about.html">À propos</a>
+        <a class="nav__link" href="services.html">Services</a>
+        <a class="nav__link" href="portfolio.html">Portfolio</a>
+        <a class="nav__link" href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page">
+    <div class="container">
+
+      <!-- En-tête -->
+      <div class="about-hero">
+        <span class="section__label">Studio</span>
+        <h1>À propos</h1>
+        <p class="muted" style="max-width:55ch; margin-top:8px;">
+          Derrière chaque image, il y a une vision. Voici celle de Tybon00 et du studio E-XELCOM.
+        </p>
+      </div>
+
+      <!-- Profil + bio -->
+      <div class="about-split split" style="margin-top:52px; align-items:flex-start;">
+
+        <div>
+          <div class="quote">
+            <p>« L'image doit parler avant même qu'on la regarde. »</p>
+            <cite>— Tybon00, fondatrice de E-XELCOM</cite>
+          </div>
+
+          <p style="margin-top:20px;">
+            E-XELCOM est un studio créatif fondé à <strong>Dakar</strong> par <strong>Tybon00</strong>.
+            Passionnée d'image depuis toujours, elle a bâti ce studio pour offrir aux marques,
+            entrepreneurs et créateurs une identité visuelle forte, cohérente et mémorable.
+          </p>
+          <p style="margin-top:12px; color: var(--muted);">
+            De la couverture événementielle aux campagnes digitales, chaque projet est traité
+            avec la même exigence : comprendre, créer, livrer l'excellence.
+          </p>
+
+          <!-- Timeline -->
+          <div class="timeline" style="margin-top:36px;">
+            <div class="timeline__item">
+              <p class="timeline__year">2019</p>
+              <h3 class="timeline__title">Les premières lentilles</h3>
+              <p class="timeline__desc">Premiers shootings événementiels à Dakar. La passion devient métier.</p>
+            </div>
+            <div class="timeline__item">
+              <p class="timeline__year">2021</p>
+              <h3 class="timeline__title">Création de E-XELCOM</h3>
+              <p class="timeline__desc">Naissance du studio — photo, vidéo, infographie et 3D réunis sous une seule marque.</p>
+            </div>
+            <div class="timeline__item">
+              <p class="timeline__year">2023</p>
+              <h3 class="timeline__title">Expansion digitale</h3>
+              <p class="timeline__desc">Lancement des offres communication digitale et spots publicitaires.</p>
+            </div>
+            <div class="timeline__item">
+              <p class="timeline__year">2025</p>
+              <h3 class="timeline__title">Studio premium</h3>
+              <p class="timeline__desc">Plus de 150 projets réalisés, une équipe de collaborateurs fidèles, et une vision claire.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Photo profil -->
+        <div style="display:flex; justify-content:center;">
+          <div class="profileWrap">
+            <img class="profileImg" src="assets/img/portrait.jpeg" alt="Tybon00 — Fondatrice E-XELCOM" loading="lazy" />
+            <span class="profileBadge">Studio E-XELCOM · Dakar</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Valeurs -->
+      <div class="about-values" style="margin-top:72px;">
+        <span class="section__label">ADN</span>
+        <h2 style="margin-bottom:24px;">Ce qui nous <em>définit</em></h2>
+        <div class="grid cards">
+          <article class="card">
+            <div class="card__icon">👁️</div>
+            <h3>Vision</h3>
+            <p>Créer des visuels qui élèvent les marques et racontent une histoire authentique.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon">💎</div>
+            <h3>Valeurs</h3>
+            <p>Qualité, créativité, professionnalisme et ponctualité — à chaque projet.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon">⚡</div>
+            <h3>Process</h3>
+            <p>Brief → Direction artistique → Production → Post-prod → Livraison.</p>
+          </article>
+        </div>
+      </div>
+
+      <div class="about-actions" style="margin-top:40px;">
+        <a class="btn btn--primary" href="contact.html">Travailler avec nous</a>
+        <a class="btn btn--ghost" href="portfolio.html" style="margin-left:10px;">Voir le portfolio</a>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <strong>E-XELCOM</strong> <span style="color:var(--muted)">by Tybon00</span>
+          <p>Creative Visual Studio · Dakar</p>
+          <p class="footer__tagline">Des visuels qui parlent avant même qu'on les regarde.</p>
+        </div>
+        <div class="footer__col">
+          <h4>Navigation</h4>
+          <div class="footer__links">
+            <a href="index.html">Accueil</a>
+            <a href="about.html">À propos</a>
+            <a href="services.html">Services</a>
+            <a href="portfolio.html">Portfolio</a>
+            <a href="contact.html">Contact</a>
+          </div>
+        </div>
+        <div class="footer__col">
+          <h4>Nous suivre</h4>
+          <div class="footer__socials">
+            <a class="footer__social" href="#" aria-label="Instagram">📸</a>
+            <a class="footer__social" href="#" aria-label="TikTok">🎵</a>
+            <a class="footer__social" data-wa href="#" aria-label="WhatsApp">💬</a>
+            <a class="footer__social" href="#" aria-label="YouTube">▶️</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copy">© <span id="year"></span> E-XELCOM. Tous droits réservés.</p>
+        <div class="footer__legal">
+          <a href="#">Mentions légales</a>
+          <a href="#">Politique de confidentialité</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <a class="waFloat" data-wa href="#" aria-label="Contacter sur WhatsApp">💬</a>
+</body>
+</html>
